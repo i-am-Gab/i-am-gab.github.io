@@ -53,20 +53,6 @@
     }
 })();
 (() => {
-    const download = document.querySelector("[data-resume]");
-    const pending = document.querySelector("[data-resume-pending]");
-
-    if (download && pending) {
-        fetch(download.href, { method: "HEAD" })
-            .then((response) => {
-                if (response.ok && response.headers.get("content-type")?.startsWith("application/pdf")) {
-                    download.hidden = false;
-                    pending.hidden = true;
-                }
-            })
-            .catch(() => {});
-    }
-
     const menu = document.getElementById("menuPrincipal");
     menu?.addEventListener("click", (event) => {
         const link = event.target.closest('a[href^="#"]');

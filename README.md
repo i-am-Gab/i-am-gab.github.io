@@ -4,18 +4,29 @@ O portfólio em português abre em `index.html`. O currículo em inglês está e
 
 ## Rodar localmente
 
-Na pasta `i-am-gab.github.io`, instale as dependências na primeira vez e inicie o servidor do Vite.
+Use Node.js 20.19 ou superior na série 20, ou Node.js 22.12 ou superior. Se ainda não tiver o repositório, clone-o e entre na pasta.
+
+```powershell
+git clone https://github.com/i-am-Gab/i-am-gab.github.io.git
+cd i-am-gab.github.io
+```
+
+Dentro da pasta, instale as dependências na primeira vez e inicie o servidor local.
 
 ```powershell
 npm ci
 npm run dev
 ```
 
-Abra [localhost:5173](http://localhost:5173/) para ver o portfólio em português ou [localhost:5173/en/](http://localhost:5173/en/) para ver o currículo em inglês. Se a porta estiver ocupada, use o endereço indicado no terminal. Para encerrar o servidor, pressione Ctrl+C.
+- [localhost:5173](http://localhost:5173/) abre o portfólio em português.
+- [localhost:5173/en/](http://localhost:5173/en/) abre o currículo em inglês.
 
-O Vite é usado no desenvolvimento local. O Bootstrap e os ícones carregam pela internet.
+Se a porta estiver ocupada, use o endereço mostrado no terminal. Pressione Ctrl+C para encerrar o servidor. O Bootstrap e os ícones carregam pela internet.
 
+## Atualizar os currículos
 
-Coloque os PDFs em `assets/curriculos/` com os nomes `curriculo-pt-br.pdf` e `curriculo-en.pdf`. Cada página ativa o download correspondente quando o arquivo está disponível.
+Substitua os PDFs em `assets/curriculos/` mantendo os nomes `curriculo-pt-br.pdf` e `curriculo-en.pdf`. O botão de cada página baixa o arquivo correspondente.
 
-Para publicar na raiz do perfil, use o repositório `i-am-gab.github.io` da conta `i-am-gab` e configure o GitHub Pages para publicar a pasta raiz da branch principal.
+## Publicação
+
+O GitHub Pages publica os arquivos estáticos na raiz da branch `main`. O Vite é usado para desenvolvimento local.
