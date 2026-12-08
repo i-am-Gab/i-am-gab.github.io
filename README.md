@@ -4,15 +4,17 @@ O portfólio em português abre em `index.html`. O currículo em inglês está e
 
 ## Rodar localmente
 
-Em um terminal, abra a pasta do repositório `i-am-gab.github.io` (a que contém `index.html`) e inicie o servidor do Python 3.
+Na pasta `i-am-gab.github.io`, instale as dependências na primeira vez e inicie o servidor do Vite.
 
 ```powershell
-python -m http.server 8000
+npm ci
+npm run dev
 ```
 
-Abra [localhost:8000](http://localhost:8000/) para ver o portfólio em português ou [localhost:8000/en/](http://localhost:8000/en/) para ver o currículo em inglês.
+Abra [localhost:5173](http://localhost:5173/) para ver o portfólio em português ou [localhost:5173/en/](http://localhost:5173/en/) para ver o currículo em inglês. Se a porta estiver ocupada, use o endereço indicado no terminal. Para encerrar o servidor, pressione Ctrl+C.
 
-O site é estático. O Bootstrap e os ícones carregam pela internet. Use o endereço local para testar os botões de download, que consultam os PDFs por HTTP. Para encerrar o servidor, pressione Ctrl+C no terminal.
+O Vite é usado no desenvolvimento local. O Bootstrap e os ícones carregam pela internet.
+
 
 Coloque os PDFs em `assets/curriculos/` com os nomes `curriculo-pt-br.pdf` e `curriculo-en.pdf`. Cada página ativa o download correspondente quando o arquivo está disponível.
 
