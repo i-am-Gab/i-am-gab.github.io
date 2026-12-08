@@ -68,20 +68,25 @@
 })();
 
 (() => {
-    const dialog = document.getElementById("agrodigital-gallery");
-    const triggers = [...document.querySelectorAll("#agrodigital-requisitos [data-gallery-trigger]")];
-    if (!dialog?.showModal || !triggers.length) return;
+    const dialog = document.getElementById("project-gallery");
+    if (!dialog?.showModal) return;
+
+    const title = document.getElementById("project-gallery-title");
 
     const image = dialog.querySelector(".gallery-dialog-image");
     const caption = dialog.querySelector(".gallery-dialog-caption");
     const english = document.documentElement.lang === "en";
+    let triggers = [];
     let active = 0;
     let opener;
 
     function showPhoto(index) {
         active = (index + triggers.length) % triggers.length;
         const trigger = triggers[active];
-        const text = trigger.querySelector("img").alt;
+        const thumbnail = trigger.querySelector("img");
+        const text = thumbnail.alt;
+        image.width = Number(thumbnail.getAttribute("width"));
+        image.height = Number(thumbnail.getAttribute("height"));
         image.alt = text;
         image.src = trigger.href;
         const position = english ? 'Photo ' + (active + 1) + ' of ' + triggers.length
@@ -89,16 +94,21 @@
         caption.textContent = position + ' · ' + text;
     }
 
-    triggers.forEach((trigger, index) => {
-        trigger.setAttribute("aria-haspopup", "dialog");
-        trigger.addEventListener("click", (event) => {
-            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-            event.preventDefault();
-            opener = trigger;
-            showPhoto(index);
-            dialog.showModal();
+    for (const gallery of document.querySelectorAll("[data-screenshot-gallery]")) {
+        const photos = [...gallery.querySelectorAll("[data-gallery-trigger]")];
+        photos.forEach((trigger, index) => {
+            trigger.setAttribute("aria-haspopup", "dialog");
+            trigger.addEventListener("click", (event) => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                opener = trigger;
+                triggers = photos;
+                title.textContent = gallery.dataset.screenshotGallery;
+                showPhoto(index);
+                dialog.showModal();
+            });
         });
-    });
+    }
 
     dialog.querySelector("[data-gallery-previous]").addEventListener("click", () => showPhoto(active - 1));
     dialog.querySelector("[data-gallery-next]").addEventListener("click", () => showPhoto(active + 1));

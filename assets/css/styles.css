@@ -869,3 +869,9 @@ html:has(.gallery-dialog[open]) {
     min-height: 44px;
     padding: .4rem .75rem;
 }
+
+.checklist-gallery-thumbnail {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+}
