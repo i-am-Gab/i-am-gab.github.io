@@ -23,7 +23,7 @@
     href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 
 <!-- CSS próprio -->
-<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/styles.css?v=gallery">
 
 
     <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon.png">
@@ -576,27 +576,45 @@
                 <article id="agrodigital-requisitos" class="project-card mt-4" aria-labelledby="agrodigital-title">
                     <h3 id="agrodigital-title">AgroDigital Requisitos</h3>
                     <p>Interface web para consultar as histórias de usuário do SIDAGRO por módulo. A busca ajuda a localizar requisitos por palavra-chave, e a página de cada história organiza critérios de aceitação e regras de negócio para facilitar a consulta.</p>
-                    <p class="small mb-3">Selecione uma captura para vê-la em tamanho original.</p>
+                    <p class="small mb-3">As imagens mostram uma versão ilustrativa do AgroDigital Requisitos. A ferramenta principal usa o mesmo design.</p>
                     <div class="row g-3">
                             <figure class="col-sm-6 col-lg-4 mb-0">
-                                <a class="d-block" href="assets/img/agrodigital-requisitos/modulos-claro.png" aria-label="Ver captura em tamanho original: Página inicial com os módulos Geral, Animal e Rebanho">
+                                <a class="d-block" data-gallery-trigger href="assets/img/agrodigital-requisitos/modulos-claro.png" aria-label="Ampliar captura: Página inicial com os módulos Geral, Animal e Rebanho">
                                     <img class="img-fluid rounded-3 border w-100" src="assets/img/agrodigital-requisitos/modulos-claro.png" width="1440" height="731" loading="lazy" decoding="async" alt="Página inicial com os módulos Geral, Animal e Rebanho">
                                 </a>
                                 <figcaption class="small mt-2">Página inicial com os módulos Geral, Animal e Rebanho</figcaption>
                             </figure>
                             <figure class="col-sm-6 col-lg-4 mb-0">
-                                <a class="d-block" href="assets/img/agrodigital-requisitos/modulo-geral.png" aria-label="Ver captura em tamanho original: Módulo Geral com as histórias Pessoa física e Pessoa jurídica">
+                                <a class="d-block" data-gallery-trigger href="assets/img/agrodigital-requisitos/modulo-geral.png" aria-label="Ampliar captura: Módulo Geral com as histórias Pessoa física e Pessoa jurídica">
                                     <img class="img-fluid rounded-3 border w-100" src="assets/img/agrodigital-requisitos/modulo-geral.png" width="1440" height="731" loading="lazy" decoding="async" alt="Módulo Geral com as histórias Pessoa física e Pessoa jurídica">
                                 </a>
                                 <figcaption class="small mt-2">Módulo Geral com as histórias Pessoa física e Pessoa jurídica</figcaption>
                             </figure>
                             <figure class="col-sm-6 col-lg-4 mb-0">
-                                <a class="d-block" href="assets/img/agrodigital-requisitos/modulos-escuro.png" aria-label="Ver captura em tamanho original: Página dos módulos com o tema escuro ativado">
+                                <a class="d-block" data-gallery-trigger href="assets/img/agrodigital-requisitos/modulos-escuro.png" aria-label="Ampliar captura: Página dos módulos com o tema escuro ativado">
                                     <img class="img-fluid rounded-3 border w-100" src="assets/img/agrodigital-requisitos/modulos-escuro.png" width="1440" height="731" loading="lazy" decoding="async" alt="Página dos módulos com o tema escuro ativado">
                                 </a>
                                 <figcaption class="small mt-2">Página dos módulos com o tema escuro ativado</figcaption>
                             </figure>
                     </div>
+                    <dialog id="agrodigital-gallery" class="gallery-dialog" aria-labelledby="agrodigital-gallery-title">
+                        <div class="gallery-dialog-content">
+                            <div class="gallery-dialog-header">
+                                <h4 class="h6 mb-0" id="agrodigital-gallery-title">Capturas do AgroDigital Requisitos</h4>
+                                <form method="dialog">
+                                    <button class="btn btn-outline-primary" type="submit" autofocus>Fechar</button>
+                                </form>
+                            </div>
+                            <figure class="gallery-dialog-figure">
+                                <img class="gallery-dialog-image" src="assets/img/agrodigital-requisitos/modulos-claro.png" alt="Página inicial com os módulos Geral, Animal e Rebanho" width="1440" height="731" loading="lazy">
+                                <figcaption class="gallery-dialog-caption" aria-live="polite"></figcaption>
+                            </figure>
+                            <div class="gallery-dialog-navigation">
+                                <button class="btn btn-outline-primary" type="button" data-gallery-previous>Foto anterior</button>
+                                <button class="btn btn-outline-primary" type="button" data-gallery-next>Próxima foto</button>
+                            </div>
+                        </div>
+                    </dialog>
                 </article>
 
                 <section id="professional-projects" class="mt-5" aria-labelledby="professional-projects-title">
@@ -1313,7 +1331,7 @@
 </script>
 
 <!-- JavaScript próprio -->
-<script src="assets/js/script.js"></script>
+<script src="assets/js/script.js?v=gallery"></script>
 
 </body>
 

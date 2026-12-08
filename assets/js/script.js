@@ -66,3 +66,48 @@
         bootstrap.Collapse.getOrCreateInstance(menu, { toggle: false }).hide();
     });
 })();
+
+(() => {
+    const dialog = document.getElementById("agrodigital-gallery");
+    const triggers = [...document.querySelectorAll("#agrodigital-requisitos [data-gallery-trigger]")];
+    if (!dialog?.showModal || !triggers.length) return;
+
+    const image = dialog.querySelector(".gallery-dialog-image");
+    const caption = dialog.querySelector(".gallery-dialog-caption");
+    const english = document.documentElement.lang === "en";
+    let active = 0;
+    let opener;
+
+    function showPhoto(index) {
+        active = (index + triggers.length) % triggers.length;
+        const trigger = triggers[active];
+        const text = trigger.querySelector("img").alt;
+        image.alt = text;
+        image.src = trigger.href;
+        const position = english ? 'Photo ' + (active + 1) + ' of ' + triggers.length
+            : 'Foto ' + (active + 1) + ' de ' + triggers.length;
+        caption.textContent = position + ' · ' + text;
+    }
+
+    triggers.forEach((trigger, index) => {
+        trigger.setAttribute("aria-haspopup", "dialog");
+        trigger.addEventListener("click", (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            opener = trigger;
+            showPhoto(index);
+            dialog.showModal();
+        });
+    });
+
+    dialog.querySelector("[data-gallery-previous]").addEventListener("click", () => showPhoto(active - 1));
+    dialog.querySelector("[data-gallery-next]").addEventListener("click", () => showPhoto(active + 1));
+
+    dialog.addEventListener("keydown", (event) => {
+        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+        event.preventDefault();
+        showPhoto(active + (event.key === "ArrowLeft" ? -1 : 1));
+    });
+
+    dialog.addEventListener("close", () => opener?.focus({ preventScroll: true }));
+})();

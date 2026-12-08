@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="64x64" href="../assets/img/favicon.png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=gallery">
 </head>
 <body>
     <a href="#conteudo" class="skip-link">Skip to main content</a>
@@ -141,27 +141,45 @@
             <article id="agrodigital-requisitos" class="project-card mt-4" aria-labelledby="agrodigital-title">
                 <h3 id="agrodigital-title">AgroDigital Requisitos</h3>
                 <p>A web interface for browsing SIDAGRO user stories by module. Search helps teams find requirements by keyword, and individual story pages organize acceptance criteria and business rules for easier reference.</p>
-                <p class="small mb-3">Select a screenshot to view it at full size.</p>
+                <p class="small mb-3">These screenshots show an illustrative version of AgroDigital Requisitos. The main tool uses the same design.</p>
                 <div class="row g-3">
                         <figure class="col-sm-6 col-lg-4 mb-0">
-                            <a class="d-block" href="../assets/img/agrodigital-requisitos/modulos-claro.png" aria-label="View full-size screenshot: Home page with the General, Animal, and Herd modules">
+                            <a class="d-block" data-gallery-trigger href="../assets/img/agrodigital-requisitos/modulos-claro.png" aria-label="Enlarge screenshot: Home page with the General, Animal, and Herd modules">
                                 <img class="img-fluid rounded-3 border w-100" src="../assets/img/agrodigital-requisitos/modulos-claro.png" width="1440" height="731" loading="lazy" decoding="async" alt="Home page with the General, Animal, and Herd modules">
                             </a>
                             <figcaption class="small mt-2">Home page with the General, Animal, and Herd modules</figcaption>
                         </figure>
                         <figure class="col-sm-6 col-lg-4 mb-0">
-                            <a class="d-block" href="../assets/img/agrodigital-requisitos/modulo-geral.png" aria-label="View full-size screenshot: General module with the Individual and Legal Entity user stories">
+                            <a class="d-block" data-gallery-trigger href="../assets/img/agrodigital-requisitos/modulo-geral.png" aria-label="Enlarge screenshot: General module with the Individual and Legal Entity user stories">
                                 <img class="img-fluid rounded-3 border w-100" src="../assets/img/agrodigital-requisitos/modulo-geral.png" width="1440" height="731" loading="lazy" decoding="async" alt="General module with the Individual and Legal Entity user stories">
                             </a>
                             <figcaption class="small mt-2">General module with the Individual and Legal Entity user stories</figcaption>
                         </figure>
                         <figure class="col-sm-6 col-lg-4 mb-0">
-                            <a class="d-block" href="../assets/img/agrodigital-requisitos/modulos-escuro.png" aria-label="View full-size screenshot: Module overview with dark mode enabled">
+                            <a class="d-block" data-gallery-trigger href="../assets/img/agrodigital-requisitos/modulos-escuro.png" aria-label="Enlarge screenshot: Module overview with dark mode enabled">
                                 <img class="img-fluid rounded-3 border w-100" src="../assets/img/agrodigital-requisitos/modulos-escuro.png" width="1440" height="731" loading="lazy" decoding="async" alt="Module overview with dark mode enabled">
                             </a>
                             <figcaption class="small mt-2">Module overview with dark mode enabled</figcaption>
                         </figure>
                 </div>
+                <dialog id="agrodigital-gallery" class="gallery-dialog" aria-labelledby="agrodigital-gallery-title">
+                    <div class="gallery-dialog-content">
+                        <div class="gallery-dialog-header">
+                            <h4 class="h6 mb-0" id="agrodigital-gallery-title">AgroDigital Requisitos screenshots</h4>
+                            <form method="dialog">
+                                <button class="btn btn-outline-primary" type="submit" autofocus>Close</button>
+                            </form>
+                        </div>
+                        <figure class="gallery-dialog-figure">
+                            <img class="gallery-dialog-image" src="../assets/img/agrodigital-requisitos/modulos-claro.png" alt="Home page with the General, Animal, and Herd modules" width="1440" height="731" loading="lazy">
+                            <figcaption class="gallery-dialog-caption" aria-live="polite"></figcaption>
+                        </figure>
+                        <div class="gallery-dialog-navigation">
+                            <button class="btn btn-outline-primary" type="button" data-gallery-previous>Previous photo</button>
+                            <button class="btn btn-outline-primary" type="button" data-gallery-next>Next photo</button>
+                        </div>
+                    </div>
+                </dialog>
             </article>
 
             <section id="professional-projects" class="mt-5" aria-labelledby="professional-projects-title">
@@ -245,6 +263,6 @@
     </main>
     <footer class="footer"><div class="container">© 2026 Gabriel. All rights reserved.</div></footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/script.js?v=gallery"></script>
 </body>
 </html>
