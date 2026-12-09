@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="64x64" href="../assets/img/favicon.png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="../assets/css/styles.css?v=keyboard-focus">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=portfolio-review">
 </head>
 <body>
     <a href="#conteudo" class="skip-link">Skip to main content</a>
@@ -30,6 +30,7 @@
                     <ul class="navbar-nav ms-auto align-items-md-center gap-md-1">
                         <li class="nav-item"><a class="nav-link" href="#atuacoes">Experience</a></li>
                         <li class="nav-item"><a class="nav-link" href="#projetos">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#case-sucesso">Case study</a></li>
                         <li class="nav-item"><a class="nav-link" href="#pesquisa">Research</a></li>
                         <li class="nav-item"><a class="nav-link" href="#habilidades">Skills</a></li>
                         <li class="nav-item"><a class="nav-link" href="#contato">Contact</a></li>
@@ -48,7 +49,8 @@
             <div class="container">
                 <p class="eyebrow">Digital accessibility · UI/UX · Software quality</p>
                 <h1 id="nome" class="display-4">Gabriel Aguiar Alves e Silva</h1>
-                <p class="reading-intro">Information Systems student focused on digital accessibility, user experience, and software quality. I evaluate web and mobile interfaces, document barriers, and help development teams build more accessible products.</p>
+                <p class="h4 mt-3 fw-semibold">Technology that includes people.</p>
+                <p class="reading-intro">I hold a bachelor’s degree in Information Systems from the Federal University of Lavras (UFLA). I evaluate web and mobile interfaces, document accessibility barriers, and help teams build more accessible digital products.</p>
                 <div class="d-flex flex-wrap gap-3 mt-4">
                     <a href="#featured-projects" class="btn btn-primary">View featured projects</a>
                     <a href="../assets/curriculos/curriculo-en.pdf" class="btn btn-outline-primary" download>Download résumé (PDF)</a>
@@ -69,7 +71,7 @@
                                 Relative reduction in average nonconformance across the 12 accessibility criteria assessed.
                             </p>
                             <p>I helped bring accessible components, technical guidance, and team training into the development workflow.</p>
-                            <p class="mt-auto mb-0"><a class="case-link" href="#sidagro-project">See my contribution to SIDAGRO</a></p>
+                            <p class="mt-auto mb-0"><a class="case-link" href="#case-sucesso">Read the SIDAGRO case study</a></p>
                         </article>
                     </div>
                     <div class="col-md-6">
@@ -202,6 +204,9 @@
                                 </a>
                                 <figcaption class="small mt-2">Generated checklist with progress tracking</figcaption>
                             </figure>
+                            <div class="col-12" data-gallery-launch hidden>
+                                <button class="btn btn-outline-primary" type="button" data-gallery-open aria-haspopup="dialog">View 5 screenshots</button>
+                            </div>
                         </div>
                     </li>
                 </ul>
@@ -224,8 +229,8 @@
                             <figcaption class="small mt-2">General module with the Individual and Legal Entity user stories</figcaption>
                         </figure>
                         <figure class="col-sm-6 col-xl-3 mb-0">
-                            <a class="d-block" data-gallery-trigger href="../assets/img/agrodigital-requisitos/pessoa-fisica.png" aria-label="Enlarge screenshot: Individual user story with acceptance criteria and in-page navigation">
-                                <img class="img-fluid rounded-3 border w-100" src="../assets/img/agrodigital-requisitos/pessoa-fisica.png" width="1440" height="858" loading="lazy" decoding="async" alt="Individual user story with acceptance criteria and in-page navigation">
+                            <a class="d-block" data-gallery-trigger href="../assets/img/agrodigital-requisitos/pessoa-fisica.png?v=redacted" aria-label="Enlarge screenshot: Individual user story with acceptance criteria and in-page navigation">
+                                <img class="img-fluid rounded-3 border w-100" src="../assets/img/agrodigital-requisitos/pessoa-fisica.png?v=redacted" width="1625" height="968" loading="lazy" decoding="async" alt="Individual user story with acceptance criteria and in-page navigation">
                             </a>
                             <figcaption class="small mt-2">Individual user story with acceptance criteria and in-page navigation</figcaption>
                         </figure>
@@ -235,6 +240,9 @@
                             </a>
                             <figcaption class="small mt-2">Module overview with dark mode enabled</figcaption>
                         </figure>
+                    <div class="col-12" data-gallery-launch hidden>
+                        <button class="btn btn-outline-primary" type="button" data-gallery-open aria-haspopup="dialog">View 4 screenshots</button>
+                    </div>
                 </div>
                 <dialog id="project-gallery" class="gallery-dialog" aria-labelledby="project-gallery-title">
                     <div class="gallery-dialog-content">
@@ -266,7 +274,7 @@
                             <p>A web system whose development team incorporated accessibility into its workflow.</p>
                             <p><strong>My contribution</strong><br>I helped the team adopt accessible components, a technical guide with 42 recommendations, and team training. In a reassessment of 12 recurring criteria, the average rate of nonconformance fell from 60.96% to 27.74%.</p>
                             <div class="mt-auto pt-2">
-                                <a class="case-link" href="../#case-sucesso" hreflang="pt-BR">Read the SIDAGRO case study (Portuguese)</a>
+                                <a class="case-link" href="#case-sucesso">Read the SIDAGRO case study</a>
                             </div>
                         </article>
                     </div>
@@ -307,13 +315,138 @@
             </section>
             </div>
         </section>
+        <section id="case-sucesso" class="reading-section case-section" aria-labelledby="titulo-case">
+            <div class="container">
+                <h2 id="titulo-case" class="display-6 fw-bold">SIDAGRO: Accessibility by Design</h2>
+                <p class="reading-intro case-intro">How the team integrated accessibility into frontend development.</p>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <article class="reading-panel case-story h-100">
+                            <h3>The problem</h3>
+                            <p>The team typically addressed accessibility after implementation. This led to rework and recurring issues across different screens.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="reading-panel case-story h-100">
+                            <h3>The approach</h3>
+                            <p>I helped integrate accessibility into the development workflow through accessible components, a technical guide with <strong>42 recommendations</strong>, and team training.</p>
+                        </article>
+                    </div>
+                </div>
+                <article class="reading-panel case-results" aria-labelledby="titulo-resultado-case">
+                    <h3 id="titulo-resultado-case">Results</h3>
+                    <p class="case-scope">Across the <strong>12 accessibility criteria with the most recurring issues</strong>, the average rate of nonconformance fell from <strong>60.96% to 27.74%</strong>.</p>
+                    <dl class="row g-3 case-metrics">
+                        <div class="col-md-4">
+                            <dt class="case-metric-heading">Before the change</dt>
+                            <dd class="case-metric-value">60.96<span>%</span></dd>
+                            <dd class="case-metric-caption">Average rate of nonconformance</dd>
+                        </div>
+                        <div class="col-md-4">
+                            <dt class="case-metric-heading">After the change</dt>
+                            <dd class="case-metric-value">27.74<span>%</span></dd>
+                            <dd class="case-metric-caption">Average rate of nonconformance</dd>
+                        </div>
+                        <div class="col-md-4">
+                            <dt class="case-metric-heading case-metric-highlight">Relative improvement</dt>
+                            <dd class="case-metric-value">54.5<span>%</span></dd>
+                            <dd class="case-metric-caption">Approximate relative reduction in nonconformance</dd>
+                        </div>
+                    </dl>
+                    <div class="reading-callout case-qualitative">
+                        <h4>Changes to the team’s process</h4>
+                        <p>The team began addressing accessibility during development. This led to more consistent interfaces and gave developers a shared reference. The work also identified the need for ongoing training and monitoring.</p>
+                    </div>
+                    <div class="case-article-link">
+                        <a class="btn btn-primary" href="#artigo-accessibility-by-design">See the SIDAGRO paper</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
         <section id="pesquisa" class="reading-section section-highlight">
             <div class="container">
                 <h2 class="display-6 fw-bold">Research</h2>
                 <p class="reading-intro">My research covers web and mobile accessibility inspections, assistive technology, and user experience. Recent studies examine large language models as support for web accessibility inspections, the coverage of ABNT NBR 17060 in mobile app assessments, and browser-based accessible video authoring.</p>
-                <a href="../#pesquisa" hreflang="pt-BR">See publications in the Portuguese portfolio</a>
+                <h3 class="h4 mt-5 mb-4" id="titulo-artigos">Articles and research papers</h3>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <article class="project-card h-100 d-flex flex-column" id="artigo-accessibility-by-design" tabindex="-1">
+                            <h4 class="h5">Accessibility by Design: An Experience Report on Integrating Accessibility into SIDAGRO</h4>
+                            <p>The report describes how the team incorporated accessibility into frontend development with accessible components, a technical guide, and team training. Manual evaluations found fewer accessibility issues across several criteria.</p>
+                            <div class="mt-auto pt-2">
+                                <p class="small mb-0">Publication link pending.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="project-card h-100 d-flex flex-column">
+                            <h4 class="h5">Accessibility Barriers in Digital Legacy Management Systems: Interaction Challenges for People with Visual Impairments</h4>
+                            <p>This study examines barriers blind users encountered in Google’s and Facebook’s digital legacy management tools, including navigation, feedback, information consistency, and screen reader interaction.</p>
+                            <div class="mt-auto pt-2">
+                                <p class="small mb-0">Publication link pending.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="project-card h-100 d-flex flex-column">
+                            <h4 class="h5">Accessibility Assessment of a Research Funding Agency’s System and a Formal Complaint: A Researcher’s Experience</h4>
+                            <p>A researcher with a visual impairment encountered barriers in the CNPq system. This report describes an evaluation against WCAG 2.2, the formal notification to the agency, and the importance of ongoing accessibility monitoring.</p>
+                            <div class="mt-auto pt-2">
+                                <a class="btn btn-outline-primary" href="https://sol.sbc.org.br/index.php/ihc/article/view/37664" aria-label="Read paper: Accessibility Assessment of a Research Funding Agency’s System and a Formal Complaint: A Researcher’s Experience">Read paper</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="project-card h-100 d-flex flex-column">
+                            <h4 class="h5">Web Accessibility Inspections by Novice Evaluators Using WCAG: An Experience Report</h4>
+                            <p>Two student groups inspected websites. One consulted WCAG 2.2 directly, while the other used a draft ABNT checklist. The report identifies criteria that caused difficulties, explains how the checklist guided the inspections, and suggests improvements to both documents.</p>
+                            <div class="mt-auto pt-2">
+                                <a class="btn btn-outline-primary" href="https://sol.sbc.org.br/index.php/ihc/article/view/32856" aria-label="Read paper: Web Accessibility Inspections by Novice Evaluators Using WCAG: An Experience Report">Read paper</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="project-card h-100 d-flex flex-column">
+                            <h4 class="h5">Hybrid Inspection: Evaluating Large Language Models for Diagnosing Web Accessibility Issues</h4>
+                            <p>The study compares AI-generated findings with manual evaluations to assess where large language models could save time, where their findings were inaccurate, and how specialists could use them in accessibility inspections.</p>
+                            <div class="mt-auto pt-2">
+                                <a class="btn btn-outline-primary" href="https://sol.sbc.org.br/index.php/webmedia/article/view/46074" aria-label="Read paper: Hybrid Inspection: Evaluating Large Language Models for Diagnosing Web Accessibility Issues">Read paper</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="project-card h-100 d-flex flex-column">
+                            <h4 class="h5">Mobile App Accessibility: Coverage and Scope of the ABNT NBR 17060 Standard</h4>
+                            <p>An analysis of five mobile app evaluations identifies gaps, partial coverage, and overlapping criteria in ABNT NBR 17060 that make accessibility issues difficult to classify.</p>
+                            <div class="mt-auto pt-2">
+                                <a class="btn btn-outline-primary" href="https://sol.sbc.org.br/index.php/webmedia/article/view/46076" aria-label="Read paper: Mobile App Accessibility: Coverage and Scope of the ABNT NBR 17060 Standard">Read paper</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="project-card h-100 d-flex flex-column">
+                            <h4 class="h5">IncluiMedia Studio: Privacy-Preserving Web Authoring for Accessible and Adaptive Video Experiences</h4>
+                            <p>This study assesses a browser-based authoring tool that uses local acoustic analysis to support track editing. The analysis improved track completeness and helped identify consistency issues. Execution failures prevented evaluation of Whisper speech recognition.</p>
+                            <div class="mt-auto pt-2">
+                                <a class="btn btn-outline-primary" href="https://sol.sbc.org.br/index.php/webmedia/article/view/46578" aria-label="Read paper: IncluiMedia Studio: Privacy-Preserving Web Authoring for Accessible and Adaptive Video Experiences">Read paper</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
             </div>
         </section>
+        <section id="formacao" class="reading-section" aria-labelledby="education-title">
+            <div class="container">
+                <h2 id="education-title" class="display-6 fw-bold mb-4">Education</h2>
+                <ul class="reading-list">
+                    <li><strong>Bachelor’s degree in Information Systems</strong><span>Federal University of Lavras (UFLA) · <time datetime="2022-10">Oct 2022</time> to <time datetime="2026-12">Dec 2026</time></span></li>
+                    <li><strong>Technical Program in Information Technology</strong><span>IFNMG · Campus Arinos · <time datetime="2019-02">Feb 2019</time> to <time datetime="2022-02">Feb 2022</time></span></li>
+                    <li><strong>High School</strong><span>IFNMG · Campus Arinos · <time datetime="2019-02">Feb 2019</time> to <time datetime="2022-02">Feb 2022</time></span></li>
+                </ul>
+            </div>
+        </section>
+
         <section id="habilidades" class="reading-section">
             <div class="container">
                 <h2 class="display-6 fw-bold">Skills and tools</h2>
@@ -337,6 +470,6 @@
     </main>
     <footer class="footer"><div class="container">© 2026 Gabriel. All rights reserved.</div></footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../assets/js/script.js?v=project-galleries"></script>
+    <script src="../assets/js/script.js?v=portfolio-review"></script>
 </body>
 </html>

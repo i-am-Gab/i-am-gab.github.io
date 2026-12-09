@@ -877,3 +877,11 @@ html:has(.gallery-dialog[open]) {
     object-fit: cover;
     object-position: top;
 }
+
+.screenshot-gallery-compact > figure:first-child {
+    width: min(100%, 34rem);
+}
+
+.screenshot-gallery-compact > [data-gallery-launch] {
+    width: 100%;
+}

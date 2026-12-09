@@ -96,18 +96,34 @@
 
     for (const gallery of document.querySelectorAll("[data-screenshot-gallery]")) {
         const photos = [...gallery.querySelectorAll("[data-gallery-trigger]")];
+        const launch = gallery.querySelector("[data-gallery-launch]");
+
+        function openGallery(trigger, index) {
+            opener = trigger;
+            triggers = photos;
+            title.textContent = gallery.dataset.screenshotGallery;
+            showPhoto(index);
+            dialog.showModal();
+        }
+
         photos.forEach((trigger, index) => {
             trigger.setAttribute("aria-haspopup", "dialog");
             trigger.addEventListener("click", (event) => {
                 if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
                 event.preventDefault();
-                opener = trigger;
-                triggers = photos;
-                title.textContent = gallery.dataset.screenshotGallery;
-                showPhoto(index);
-                dialog.showModal();
+                openGallery(trigger, index);
             });
         });
+
+        if (launch && photos.length > 1) {
+            const button = launch.querySelector("[data-gallery-open]");
+            button.addEventListener("click", () => openGallery(button, 0));
+            photos.slice(1).forEach((trigger) => {
+                trigger.closest("figure").hidden = true;
+            });
+            gallery.classList.add("screenshot-gallery-compact");
+            launch.hidden = false;
+        }
     }
 
     dialog.querySelector("[data-gallery-previous]").addEventListener("click", () => showPhoto(active - 1));
