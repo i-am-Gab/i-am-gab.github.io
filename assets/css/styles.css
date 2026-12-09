@@ -12,7 +12,7 @@ PORTFÓLIO - ESTILO PRINCIPAL
     --primary-hover: #003f87;
     --primary-soft: #e8f1fb;
     --border: #cfd8e3;
-    --focus: #ffbf47;
+    --focus: #003f87;
     --shadow-sm: 0 4px 16px rgba(18, 38, 63, 0.08);
     --shadow-md: 0 12px 32px rgba(18, 38, 63, 0.12);
     --shadow-lg: 0 24px 50px rgba(18, 38, 63, 0.16);
@@ -41,7 +41,7 @@ PORTFÓLIO - ESTILO PRINCIPAL
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 88px;
+    scroll-padding-top: 6rem;
 }
 
 body {
@@ -71,7 +71,9 @@ a:hover {
     color: var(--primary-hover);
 }
 
-:focus-visible {
+:focus-visible,
+.btn:focus-visible,
+.navbar-toggler:focus-visible {
     outline: 3px solid var(--focus);
     outline-offset: 3px;
 }

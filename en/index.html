@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="64x64" href="../assets/img/favicon.png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="../assets/css/styles.css?v=project-galleries">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=keyboard-focus">
 </head>
 <body>
     <a href="#conteudo" class="skip-link">Skip to main content</a>
@@ -49,9 +49,45 @@
                 <p class="eyebrow">Digital accessibility · UI/UX · Software quality</p>
                 <h1 id="nome" class="display-4">Gabriel Aguiar Alves e Silva</h1>
                 <p class="reading-intro">Information Systems student focused on digital accessibility, user experience, and software quality. I evaluate web and mobile interfaces, document barriers, and help development teams build more accessible products.</p>
-                <a href="../assets/curriculos/curriculo-en.pdf" class="btn btn-primary" download>Download résumé (PDF)</a>
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a href="#featured-projects" class="btn btn-primary">View featured projects</a>
+                    <a href="../assets/curriculos/curriculo-en.pdf" class="btn btn-outline-primary" download>Download résumé (PDF)</a>
+                </div>
             </div>
         </section>
+
+        <section id="featured-projects" class="reading-section section-highlight py-5" aria-labelledby="featured-projects-title">
+            <div class="container">
+                <h2 id="featured-projects-title" class="display-6 fw-bold mb-4">Featured projects</h2>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <article class="reading-panel h-100 d-flex flex-column">
+                            <p class="reading-label mb-2">FundecC</p>
+                            <h3 class="h4 mb-3">SIDAGRO</h3>
+                            <p class="mb-3">
+                                <strong class="d-block display-6 fw-bold mb-1">54.5%</strong>
+                                Relative reduction in average nonconformance across the 12 accessibility criteria assessed.
+                            </p>
+                            <p>I helped bring accessible components, technical guidance, and team training into the development workflow.</p>
+                            <p class="mt-auto mb-0"><a class="case-link" href="#sidagro-project">See my contribution to SIDAGRO</a></p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="reading-panel h-100 d-flex flex-column">
+                            <p class="reading-label mb-2">Gafit</p>
+                            <h3 class="h4 mb-3">GUGS Motoboy Express</h3>
+                            <p class="mb-3">
+                                <strong class="d-block display-6 fw-bold mb-1">Up to 30%</strong>
+                                Reduction in response times for critical features.
+                            </p>
+                            <p>I built features for delivery operations and helped deliver four integration modules.</p>
+                            <p class="mt-auto mb-0"><a class="case-link" href="#gugs-project">See my contribution to GUGS</a></p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section id="atuacoes" class="reading-section section-highlight">
             <div class="container">
                 <h2 class="display-6 fw-bold mb-4">Experience</h2>
@@ -235,7 +271,7 @@
                         </article>
                     </div>
                     <div class="col-md-6">
-                        <article class="project-card h-100 d-flex flex-column">
+                        <article class="project-card h-100 d-flex flex-column" id="gugs-project">
                             <p class="reading-label">Gafit</p>
                             <h4>GUGS Motoboy Express</h4>
                             <p>A logistics platform where restaurants, other businesses, and motorcycle couriers track deliveries in real time.</p>
